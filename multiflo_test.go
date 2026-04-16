@@ -6,7 +6,7 @@ import (
 	"math/rand"
 	"multiflo"
 	"sync"
-	"sync/atomic"
+	"sync/atomic
 	"testing"
 	"time"
 )
